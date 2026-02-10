@@ -1,0 +1,37 @@
+npc_definitions:
+  - symbol: TEST_301
+    name: "Test Fighter"
+    guild: GIL_BAU
+    id: 301
+    level: 20
+    archetype: fighter
+    equipped_item: ItMw_1H_SLD_Sword
+    armor: ITAR_MIL_M
+    default_position: NW_TEST_WP_01
+  - symbol: TEST_302
+    name: "Test Civilian"
+    guild: GIL_BAU
+    id: 302
+    level: 5
+    archetype: civilian
+    equipped_item: ItMw_1h_Bau_Mace
+    armor: ITAR_BauBabe_M
+    default_position: NW_TEST_WP_02
+  - symbol: TEST_303
+    name: "Test Mage"
+    guild: GIL_KDF
+    id: 303
+    level: 40
+    archetype: mage
+    equipped_item: ItRw_Spell_Mana
+    armor: ITAR_KDF_L
+    default_position: NW_TEST_WP_03
+  - symbol: TEST_304
+    name: "Test Guard"
+    guild: GIL_MIL
+    id: 304
+    level: 60
+    archetype: fighter
+    equipped_item: ItMw_1H_Mil_Sword
+    armor: ITAR_MIL_M
+    default_position: NW_TEST_WP_04

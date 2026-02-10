@@ -1,0 +1,817 @@
+actions:
+  -
+    action: TA_Announce_Herold
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Perform the specified routine action at the waypoint during the time window."
+  -
+    action: TA_Circle
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Circle around a waypoint during the time window."
+  -
+    action: TA_Concert
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Perform the specified routine action at the waypoint during the time window."
+  -
+    action: TA_Cook_Cauldron
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Perform the specified routine action at the waypoint during the time window."
+  -
+    action: TA_Cook_Pan
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Perform the specified routine action at the waypoint during the time window."
+  -
+    action: TA_Cook_Stove
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Cook at the stove waypoint during the time window."
+  -
+    action: TA_FleeToWP
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Flee to the waypoint during the time window."
+  -
+    action: TA_Follow_Player
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Perform the specified routine action at the waypoint during the time window."
+  -
+    action: TA_Ghost
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Perform the specified routine action at the waypoint during the time window."
+  -
+    action: TA_GhostWusel
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Perform the specified routine action at the waypoint during the time window."
+  -
+    action: TA_Guard_Hammer
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Perform the specified routine action at the waypoint during the time window."
+  -
+    action: TA_Guard_Passage
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Perform the specified routine action at the waypoint during the time window."
+  -
+    action: TA_Guide_Player
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Guide the player at the waypoint during the time window."
+  -
+    action: TA_Pee
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Perform the specified routine action at the waypoint during the time window."
+  -
+    action: TA_Pick_FP
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Perform the specified routine action at the waypoint during the time window."
+  -
+    action: TA_Pick_Ore
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Perform the specified routine action at the waypoint during the time window."
+  -
+    action: TA_Play_Lute
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Perform the specified routine action at the waypoint during the time window."
+  -
+    action: TA_Potion_Alchemy
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Perform the specified routine action at the waypoint during the time window."
+  -
+    action: TA_Practice_Sword
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Perform the specified routine action at the waypoint during the time window."
+  -
+    action: TA_Pray_Innos
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Perform the specified routine action at the waypoint during the time window."
+  -
+    action: TA_Pray_Innos_FP
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Perform the specified routine action at the waypoint during the time window."
+  -
+    action: TA_Preach_Vatras
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Perform the specified routine action at the waypoint during the time window."
+  -
+    action: TA_Rake_FP
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Perform the specified routine action at the waypoint during the time window."
+  -
+    action: TA_RangerMeeting
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Perform the specified routine action at the waypoint during the time window."
+  -
+    action: TA_Read_Bookstand
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Read at a bookstand waypoint during the time window."
+  -
+    action: TA_Repair_Hut
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Perform the specified routine action at the waypoint during the time window."
+  -
+    action: TA_Roast_Scavenger
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Perform the specified routine action at the waypoint during the time window."
+  -
+    action: TA_RunToWP
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Run to the waypoint and stay on task during the time window."
+  -
+    action: TA_Saw
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Perform the specified routine action at the waypoint during the time window."
+  -
+    action: TA_Sit_Bench
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Sit on a bench at the waypoint during the time window."
+  -
+    action: TA_Sit_Campfire
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Sit at a campfire at the waypoint during the time window."
+  -
+    action: TA_Sit_Chair
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Sit on a chair at the waypoint during the time window."
+  -
+    action: TA_Sit_Throne
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Sit on a throne at the waypoint during the time window."
+  -
+    action: TA_Sleep
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Sleep at the waypoint during the time window."
+  -
+    action: TA_Smalltalk
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Perform smalltalk/idle chat at the waypoint during the time window."
+  -
+    action: TA_Smith_Anvil
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Perform the specified routine action at the waypoint during the time window."
+  -
+    action: TA_Smith_Cool
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Perform the specified routine action at the waypoint during the time window."
+  -
+    action: TA_Smith_Fire
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Perform the specified routine action at the waypoint during the time window."
+  -
+    action: TA_Smith_Sharp
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Perform the specified routine action at the waypoint during the time window."
+  -
+    action: TA_Smoke_Joint
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Perform the specified routine action at the waypoint during the time window."
+  -
+    action: TA_Smoke_Waterpipe
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Perform the specified routine action at the waypoint during the time window."
+  -
+    action: TA_Stand_ArmsCrossed
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Stand with arms crossed at the waypoint during the time window."
+  -
+    action: TA_Stand_Dementor
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Stand in the specified pose at the waypoint during the time window."
+  -
+    action: TA_Stand_Drinking
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Stand in the specified pose at the waypoint during the time window."
+  -
+    action: TA_Stand_Eating
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Stand and eat at the waypoint during the time window."
+  -
+    action: TA_Stand_Guarding
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Stand guard at the waypoint during the time window."
+  -
+    action: TA_Stand_Sweeping
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Stand in the specified pose at the waypoint during the time window."
+  -
+    action: TA_Stand_WP
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Stand idle at the waypoint during the time window."
+  -
+    action: TA_Stomp_Herb
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Perform the specified routine action at the waypoint during the time window."
+  -
+    action: TA_Study_WP
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Perform the specified routine action at the waypoint during the time window."
+  -
+    action: TA_Sweep_FP
+    inputs:
+      -
+        name: from
+        type: time
+        example: "08:00"
+      -
+        name: to
+        type: time
+        example: "23:00"
+      -
+        name: wp
+        type: waypoint
+        example: NW_CITY_SOME_WP
+    description: "Perform the specified routine action at the waypoint during the time window."

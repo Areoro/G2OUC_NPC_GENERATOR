@@ -1,0 +1,197 @@
+npcs:
+  -
+    symbol: TEST_401
+    base: Npc_Default
+    name: "Test Fighter Override"
+    guild: GIL_BAU
+    id: 401
+    voice: 0
+    flags: 0
+    npctype: NPCTYPE_MAIN
+    fight_tactic: FAI_HUMAN_NORMAL
+    attributes:
+      chapter: 2
+    fight:
+      skills: 43
+    stats:
+      strength: 94
+      dexterity: 57
+      mana: 10
+      hitpoints: 79
+    inventory:
+      ambient: true
+    visuals:
+      gender: MALE
+      head: Hum_Head_Bald
+      face: Face_N_Normal01
+      body: BodyTex_N
+      overlay: Humans_Militia.mds
+      fatness: 0
+      armor: ITAR_MIL_M
+    level: 25
+    default_position: NW_TEST_WP_11
+    equipment:
+      - ItMw_1H_SLD_Sword
+    routine:
+      func: Rtn_Start_401
+      tasks:
+        -
+          action: TA_Stand_Guarding
+          from: "08:00"
+          to: "23:00"
+          wp: NW_TEST_WP_11
+        -
+          action: TA_Stand_Guarding
+          from: "23:00"
+          to: "08:00"
+          wp: NW_TEST_WP_11
+  -
+    symbol: TEST_402
+    base: Npc_Default
+    name: "Test Civilian Override"
+    guild: GIL_BAU
+    id: 402
+    voice: 0
+    flags: 0
+    npctype: NPCTYPE_MAIN
+    fight_tactic: FAI_HUMAN_COWARD
+    attributes:
+      chapter: 1
+    fight:
+      skills: 8
+    stats:
+      strength: 15
+      dexterity: 15
+      mana: 3
+      hitpoints: 29
+    inventory:
+      ambient: true
+    visuals:
+      gender: MALE
+      head: Hum_Head_Normal
+      face: Face_N_Normal05
+      body: BodyTex_N
+      overlay: Humans_Relaxed.mds
+      fatness: 0
+      armor: ITAR_BAU_M
+    level: 10
+    default_position: NW_TEST_WP_12
+    equipment:
+      - ItMw_1h_Bau_Mace
+    routine:
+      func: Rtn_Custom_402
+      tasks:
+        -
+          action: TA_Sit_Bench
+          from: "10:00"
+          to: "18:00"
+          wp: NW_TEST_WP_12
+  -
+    symbol: TEST_403
+    base: Npc_Default
+    name: "Test Mage Override"
+    guild: GIL_KDF
+    id: 403
+    voice: 0
+    flags: 0
+    npctype: NPCTYPE_MAIN
+    fight_tactic: FAI_HUMAN_NORMAL
+    attributes:
+      chapter: 3
+    fight:
+      skills: 35
+    stats:
+      strength: 45
+      dexterity: 45
+      mana: 139
+      hitpoints: 82
+    inventory:
+      ambient: true
+    visuals:
+      gender: MALE
+      head: Hum_Head_Bald
+      face: Face_N_Milten
+      body: BodyTex_N
+      overlay: Humans_Mage.mds
+      fatness: 0
+      armor: ITAR_KDF_L
+    level: 50
+    default_position: NW_TEST_WP_13
+    equipment:
+      - ItRw_Spell_Mana
+    routine:
+      func: Rtn_Custom_403
+      tasks:
+        -
+          action: TA_Read_Bookstand
+          from: "08:00"
+          to: "23:00"
+          wp: NW_TEST_WP_13
+        -
+          action: TA_Read_Bookstand
+          from: "23:00"
+          to: "08:00"
+          wp: NW_TEST_WP_13
+    routines:
+      -
+        func: Rtn_Custom_403
+        tasks:
+          -
+            action: TA_Read_Bookstand
+            from: "08:00"
+            to: "22:00"
+            wp: NW_TEST_WP_13
+      -
+        func: Rtn_Custom_403_Night
+        tasks:
+          -
+            action: TA_Stand_Guarding
+            from: "22:00"
+            to: "08:00"
+            wp: NW_TEST_WP_13
+  -
+    symbol: TEST_404
+    base: Npc_Default
+    name: "Test Guard Override"
+    guild: GIL_MIL
+    id: 404
+    voice: 0
+    flags: 0
+    npctype: NPCTYPE_MAIN
+    fight_tactic: FAI_HUMAN_MASTER
+    attributes:
+      chapter: 4
+    fight:
+      skills: 77
+    stats:
+      strength: 158
+      dexterity: 107
+      mana: 28
+      hitpoints: 152
+    inventory:
+      ambient: true
+    visuals:
+      gender: MALE
+      head: Hum_Head_Bald
+      face: Face_N_Normal01
+      body: BodyTex_N
+      overlay: Humans_Militia.mds
+      fatness: 0
+      armor: ITAR_MIL_M
+    level: 70
+    default_position: NW_TEST_WP_14
+    equipment:
+      - ItMw_1H_Mil_Sword
+    routine:
+      func: Rtn_Start_404
+      tasks:
+        -
+          action: TA_Stand_Guarding
+          from: "08:00"
+          to: "23:00"
+          wp: NW_TEST_WP_14
+        -
+          action: TA_Stand_Guarding
+          from: "23:00"
+          to: "08:00"
+          wp: NW_TEST_WP_14

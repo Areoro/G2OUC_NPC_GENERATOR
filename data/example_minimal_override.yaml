@@ -1,0 +1,58 @@
+npc_definitions:
+  - symbol: TEST_401
+    name: "Test Fighter Override"
+    guild: GIL_BAU
+    id: 401
+    level: 25
+    archetype: fighter
+    equipped_item: ItMw_1H_SLD_Sword
+    armor: ITAR_MIL_M
+    default_position: NW_TEST_WP_11
+  - symbol: TEST_402
+    name: "Test Civilian Override"
+    guild: GIL_BAU
+    id: 402
+    level: 10
+    archetype: civilian
+    equipped_item: ItMw_1h_Bau_Mace
+    armor: ITAR_BAU_M
+    default_position: NW_TEST_WP_12
+    routine:
+      func: Rtn_Custom_402
+      tasks:
+        - action: TA_Sit_Bench
+          from: "10:00"
+          to: "18:00"
+          wp: "NW_TEST_WP_12"
+  - symbol: TEST_403
+    name: "Test Mage Override"
+    guild: GIL_KDF
+    id: 403
+    level: 50
+    archetype: mage
+    equipped_item: ItRw_Spell_Mana
+    armor: ITAR_KDF_L
+    default_position: NW_TEST_WP_13
+    routines:
+      - func: Rtn_Custom_403
+        tasks:
+          - action: TA_Read_Bookstand
+            from: "08:00"
+            to: "22:00"
+            wp: "NW_TEST_WP_13"
+      - func: Rtn_Custom_403_Night
+        tasks:
+          - action: TA_Stand_Guarding
+            from: "22:00"
+            to: "08:00"
+            wp: "NW_TEST_WP_13"
+    daily_routine: Rtn_Custom_403
+  - symbol: TEST_404
+    name: "Test Guard Override"
+    guild: GIL_MIL
+    id: 404
+    level: 70
+    archetype: fighter
+    equipped_item: ItMw_1H_Mil_Sword
+    armor: ITAR_MIL_M
+    default_position: NW_TEST_WP_14

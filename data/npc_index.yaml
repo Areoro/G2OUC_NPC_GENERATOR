@@ -1,0 +1,21 @@
+npcs:
+  -
+    id: 401
+    name: "Test Fighter Override"
+    level: 25
+    default_position: NW_TEST_WP_11
+  -
+    id: 402
+    name: "Test Civilian Override"
+    level: 10
+    default_position: NW_TEST_WP_12
+  -
+    id: 403
+    name: "Test Mage Override"
+    level: 50
+    default_position: NW_TEST_WP_13
+  -
+    id: 404
+    name: "Test Guard Override"
+    level: 70
+    default_position: NW_TEST_WP_14
